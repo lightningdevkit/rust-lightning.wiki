@@ -63,7 +63,7 @@ Clarification from jkczyz regarding user journeys, see action item.
 
 Submit examplels of user journeys to issue opened by jkczyz (ID pending) by December 7th. Journey definition: a set of steps a user takes to complete a goal or accomplish a task, consisting of one goal and multiple roles, and focusing on intent as opposed to features.
 
-## 16/11/2020
+## 2020-11-16
 
 Chair: @ariard
 
@@ -122,7 +122,7 @@ Sharing backlogs yet-to-be-done to give visibility to others.
 611
 742
 
-## 19/10/2020
+## 2020-10-19
 
 Chair: @ariard
 
@@ -164,7 +164,7 @@ As a general point, opening PRs first as a draft is recommended.
 646
 736
 
-## 05/10/2020
+## 2020-10-05
 
 Chair: @ariard
 
@@ -217,7 +217,7 @@ It sounds like potential users prefer good demo code over exhaustive manual. A w
 
 681 ; 653 ; 646
 
-## 09/21/2020
+## 2020-09-21
 
 Chair: @ariard
 
