@@ -1,6 +1,6 @@
-# Schedule
+See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7NM4m2ikVvHzph2Toq890w/edit#heading=h.sxl6s6jiei00) for context on the project.
 
-LDK roadmap : https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7NM4m2ikVvHzph2Toq890w/edit#heading=h.sxl6s6jiei00
+# Schedule
 
 Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen.
 
