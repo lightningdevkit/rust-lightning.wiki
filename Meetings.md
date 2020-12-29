@@ -6,18 +6,51 @@ Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN
 
 # Next Meeting Agenda
 
-**Next Meeting**: 2020-12-28 19:00 UTC on LDK slack #ldk-dev
+**Next Meeting**: 2021-01-11 19:00 UTC on LDK slack #ldk-dev
+
+# Past Meeting Notes
+
+## 2020-12-28
 
 Chair: @devrandom 
 
-- 0.0.13 reviews (#742/#752/#646/#761/#762)
-  - is #742 in 0.0.13?
-- node sample (#763, other pieces?)
-- collaboration tooling - move meeting agenda / notes to a wiki?
-- user journeys - I see the doc has a single journey (dev eval journey) - is there more needed for now?
-- what are our goals for PR turnaround?  last meeting people seemed optimistic that things are improving, but @devrandom is a bit concerned again
+### Attendees
 
-# Past Meeting Notes
+- ariard
+- devrandom
+- jkczyz
+- arik-so
+- Matt Corallo
+- Valentine Wallace
+- Brian Mancini
+
+### Current Work
+
+- 0.0.13 (#752/#646/#761/#762)
+- node sample (#763)
+
+### Discussion
+
+Progress a bit slow due to holidays.
+
+PR standards:
+
+- When to put PRs in milestones: when they block the release.  PRs that are not a deliverable for any particular release will remain without milestone assigned (but can still be high priority for other reasons - e.g. important cleanup).
+
+- smaller PRs (but not always possible)
+
+- a couple of people felt that some review items can be postponed to followup PRs
+
+- "Standard of care" for PRs: For new subsystem like gossips or routing improvements, okay to be less-than-perfect.
+For critical code paths, state machine, onchain, key management, "production quality" readiness.
+
+- While working through a PR, author may create a followup PR with followup tasks that are not critical for keeping master solid.
+
+@jkczyz to split 763 (node sample and block sync) into bite size chunks and hopefully parallelize.
+
+Need to "write down more" - maybe the new wiki will encourage.
+
+Moved meeting notes to wiki (this page).
 
 ## 2020-11-30
 
