@@ -6,13 +6,7 @@ Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN
 
 # Next Meeting Agenda
 
-* 0.0.13 pendings review (#752, #756, #762, #646)
-* BOLT updates (#828, #824, #825, #826, #829)
-* node-sample
-* LDK-website
-* LDK doc starting effort
-
-**Next Meeting**: 2021-01-11 19:00 UTC on LDK slack #ldk-dev
+**Next Meeting**: 2021-01-25 19:00 UTC on LDK slack #ldk-dev chair: Val
 
 # Past Meeting Notes
 
