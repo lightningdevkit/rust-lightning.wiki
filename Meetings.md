@@ -11,7 +11,7 @@ Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN
 Agenda:
 * [`0.0.13`](https://github.com/rust-bitcoin/rust-lightning/milestone/12): #756, #757, #752, #762
 * [MPP #646](https://github.com/rust-bitcoin/rust-lightning/pull/646)
-* sample node: [`lightning-block-source`](https://github.com/rust-bitcoin/rust-lightning/pull/774), [ChannelManager persistence #752](https://github.com/rust-bitcoin/rust-lightning/pull/752), [Antoine's new sample node](https://github.com/ariard/rust-lightning-bitcoinrpc/tree/2020-11-revamp-sample)
+* sample node: [`lightning-block-sync`](https://github.com/rust-bitcoin/rust-lightning/pull/774), [ChannelManager persistence #752](https://github.com/rust-bitcoin/rust-lightning/pull/752), [Antoine's new sample node](https://github.com/ariard/rust-lightning-bitcoinrpc/tree/2020-11-revamp-sample), [LDK architecture draft](https://docs.google.com/drawings/d/1Ql-q5gyrPnJhi7z_D39jayG0HEEVh6UEY1eULXb03Eg/edit?usp=sharing)
 * adding module for `InvoiceStore`
 * Lightning Signer PRs like https://github.com/rust-bitcoin/rust-lightning/pull/764
 * bindings
