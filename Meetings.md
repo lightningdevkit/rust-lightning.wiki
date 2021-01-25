@@ -15,6 +15,7 @@ Agenda:
 * adding module for `InvoiceStore`
 * Lightning Signer PRs like https://github.com/rust-bitcoin/rust-lightning/pull/764
 * bindings
+* developer docs
 * any new relevant spec updates? 
 * https://github.com/rust-bitcoin/rust-lightning/pull/771 nice spec update merge
 
