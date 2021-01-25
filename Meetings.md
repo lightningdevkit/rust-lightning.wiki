@@ -8,6 +8,16 @@ Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN
 
 **Next Meeting**: 2021-01-25 19:00 UTC on LDK slack #ldk-dev chair: Val
 
+Agenda:
+* [`0.0.13`](https://github.com/rust-bitcoin/rust-lightning/milestone/12): #756, #757, #752, #762
+* [MPP #646](https://github.com/rust-bitcoin/rust-lightning/pull/646)
+* sample node: [`lightning-block-source`](https://github.com/rust-bitcoin/rust-lightning/pull/774), [ChannelManager persistence #752](https://github.com/rust-bitcoin/rust-lightning/pull/752), [Antoine's new sample node](https://github.com/ariard/rust-lightning-bitcoinrpc/tree/2020-11-revamp-sample)
+* adding module for `InvoiceStore`
+* Lightning Signer PRs like https://github.com/rust-bitcoin/rust-lightning/pull/764
+* bindings
+* any new relevant spec updates? 
+* https://github.com/rust-bitcoin/rust-lightning/pull/771 nice spec update merge
+
 # Past Meeting Notes
 
 ## 2021-01-11
