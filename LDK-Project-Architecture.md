@@ -51,8 +51,10 @@ We do have a website: https://lightningdevkit.org/
 
 Ask to Val what is up to do.
 
-LDK website milestones:
-* 
+LDK website TODO
+* Contributing ?
+
+whois: Val
 
 ### LDK package
 
@@ -60,9 +62,13 @@ Ask to Matt/Arik what should be inside the package.
 
 Track issues.
 
+whois: Matt/Arik
+
 ### LDK docs
 
 Ask to Matt/Jeff what has been done on the docs-side. What are the priorities and pending issues.
+
+whois: Matt/Jeff
 
 ### LDK sample
 
@@ -74,10 +80,28 @@ Node-sample milestones :
 3. Have team members run sample on testnet
 4. Finish onboarding documentation
 
+whois?
+
 ### LDK batteries
+
+* Networking
+* KeysManager
+* Data Storage
+* BlockSource
+* Randomness
+* FeeEstimator
+* TxFilter
+* TxBroadcaster
+
+whois:?
 
 ### LDK users
 
-Ask to Steve/Jeff, what's up with feedbacks.
+whois: Steve/Jeff
 
 How to make users feedback public, maybe after Chatham Housing them ?
+
+Milestones ?
+
+### LDK communications
+
