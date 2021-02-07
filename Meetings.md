@@ -2,7 +2,7 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 
 # Schedule
 
-Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen.
+Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
 # Agenda
 
@@ -19,21 +19,28 @@ What's up ?
 
 ### LDK
 
-* 
+* better visibility and whois of LDK sub-projects ?
+* we do have a website, a guided tour ?
+* ldk-package
+* ldk-batteries
+* ldk-binding
+* ldk-docs
+* ldk-sample : https://github.com/lightningdevkit/ldk-sample/pull/1
+* ldk-users
+* ldk-communications
 
 ### BOLTs
 
+* smarter error codes: https://github.com/lightningnetwork/lightning-rfc/pull/834
+* funding expiry: https://github.com/lightningnetwork/lightning-rfc/pull/839
+* `sync_complete`
+* `option_zero_htlc_tx_fee`
+* `option_shutdown_anysegwit`
 
+### Random Box
 
+* upcoming Chaincode's Lightning Study Group
 
-
-* sample node: [`lightning-block-sync`](https://github.com/rust-bitcoin/rust-lightning/pull/774), [ChannelManager persistence #752](https://github.com/rust-bitcoin/rust-lightning/pull/752), [Antoine's new sample node](https://github.com/ariard/rust-lightning-bitcoinrpc/tree/2020-11-revamp-sample), [LDK architecture draft](https://docs.google.com/drawings/d/1Ql-q5gyrPnJhi7z_D39jayG0HEEVh6UEY1eULXb03Eg/edit?usp=sharing)
-* adding module for `InvoiceStore`
-* Lightning Signer PRs like https://github.com/rust-bitcoin/rust-lightning/pull/764
-* bindings
-* developer docs
-* any new relevant spec updates? 
-* https://github.com/rust-bitcoin/rust-lightning/pull/771 nice spec update merge
 
 # Past Meeting Notes
 
