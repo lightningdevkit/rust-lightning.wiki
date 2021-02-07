@@ -22,19 +22,42 @@ Deliver an SDK that a developer is able to download and use to build a LN wallet
 5.1 Modify the example to use a different module (different block data source, different key store, etc.)
 5.2 Integrate into an existing bitcoin wallet (such as Green, Pine, Blue Wallet)
 
+
+
+
 ### LDK website 
 
-https://lightningdevkit.org/
+We do have a website: https://lightningdevkit.org/
+
+Ask to Val what is up to do.
+
+LDK website milestones:
+* 
 
 ### LDK package
 
-?
+Ask to Matt/Arik what should be inside the package.
+
+Track issues.
 
 ### LDK docs
 
+Ask to Matt/Jeff what has been done on the docs-side. What are the priorities and pending issues.
 
-### LDK node
+### LDK sample
 
-Code 
+Ask to Antoine/Jeff/Val what's up with the sample. Track issues.
 
+Node-sample milestones :
+1. Get Concept ACK on the sample architecture
+2. Get the basic commands working/track TODO
+3. Have team members run sample on testnet
+4. Finish onboarding documentation
 
+### LDK batteries
+
+### LDK users
+
+Ask to Steve/Jeff, what's up with feedbacks.
+
+How to make users feedback public, maybe after Chatham Housing them ?
