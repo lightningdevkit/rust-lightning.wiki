@@ -4,13 +4,29 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 
 Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen.
 
-# Next Meeting Agenda
+# Agenda
 
-**Next Meeting**: 2021-01-25 19:00 UTC on LDK slack #ldk-dev chair: Val
+**Next Meeting**: 2021-02-08 19:00 UTC on LDK slack #ldk-dev chair: Jeff
 
-Agenda:
+What's up ?
+
+## Rust-Lightning
+
 * [`0.0.13`](https://github.com/rust-bitcoin/rust-lightning/milestone/12): #756, #757, #752, #762
 * [MPP #646](https://github.com/rust-bitcoin/rust-lightning/pull/646)
+* lightning-block-sync advances
+* review begs
+
+### LDK
+
+* 
+
+### BOLTs
+
+
+
+
+
 * sample node: [`lightning-block-sync`](https://github.com/rust-bitcoin/rust-lightning/pull/774), [ChannelManager persistence #752](https://github.com/rust-bitcoin/rust-lightning/pull/752), [Antoine's new sample node](https://github.com/ariard/rust-lightning-bitcoinrpc/tree/2020-11-revamp-sample), [LDK architecture draft](https://docs.google.com/drawings/d/1Ql-q5gyrPnJhi7z_D39jayG0HEEVh6UEY1eULXb03Eg/edit?usp=sharing)
 * adding module for `InvoiceStore`
 * Lightning Signer PRs like https://github.com/rust-bitcoin/rust-lightning/pull/764
