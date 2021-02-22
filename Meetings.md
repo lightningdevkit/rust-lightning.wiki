@@ -12,30 +12,23 @@ What's up ?
 
 ## Rust-Lightning
 
-* [`0.0.13`](https://github.com/rust-bitcoin/rust-lightning/milestone/12): #756, #757, #752, #762
-* [MPP #646](https://github.com/rust-bitcoin/rust-lightning/pull/646)
-* lightning-block-sync advances
-* review begs
+* 0.0.13: #756
+* MPP
+* #794, #763, #791, #799
+* review begs !
 
 ### LDK
 
-* better visibility and whois of LDK sub-projects ?
-* we do have a website, a guided tour ?
-* ldk-package
-* ldk-batteries
-* ldk-binding
-* ldk-docs
-* ldk-sample : https://github.com/lightningdevkit/ldk-sample/pull/1
-* ldk-users
-* ldk-communications
+* node sample, ARCH.md is up to review, charge on me to write TODOs
+* bindings
+* documentation : "How to dev a Lightclient", unified onboarding through node-sample code demo
 
 ### BOLTs
 
+* new feature bit to advertize compression algorithms
 * smarter error codes: https://github.com/lightningnetwork/lightning-rfc/pull/834
 * funding expiry: https://github.com/lightningnetwork/lightning-rfc/pull/839
-* `sync_complete`
-* `option_zero_htlc_tx_fee`
-* `option_shutdown_anysegwit`
+* hold fees mail & proposal: https://github.com/lightningnetwork/lightning-rfc/pull/843
 
 ### Random Box
 
@@ -43,6 +36,58 @@ What's up ?
 
 
 # Past Meeting Notes
+
+## 2021-02-08
+
+Chair: @ariard
+
+### Attendees
+
+- arik-so
+- bmancini55
+- jkczyz
+- TheBlueMatt
+- ariard
+- sr-gi
+- moneyball
+
+### Rust-Lightning
+
+0.0.13 blockers: #762, #756, #752
+
+PRs near-to-land: MPP, 791, 786,789. MPP still needs more eyes on it.
+
+### LDK
+
+The LDK project has a new website thanks to Val : https://lightningdevkit.org/. "Overview" and "Getting Started" are covering overview/RL architecture/batteries. "References" which would benefit from more diagrams. "Use Cases" is what LDK/RL can address. "Building a Node" is how you
+make a lightning node using LDK so it's argueably the starting point.
+
+A open question is how to document the different subprojects of LDK.
+
+A question under discussion is whether ldk-modules (persistence, block-sync, ...) and bindings should stay in the RL repo or be moved towards their own. "having the generated bindings code in the same repo does make the Github search functionality less useful"
+
+A side-question was about linking/owning the main RL repo by the LDK org, such increasing its visibility for prospective LN devs. Action item : "Ask to GH if we can duplicate the repo ?"
+
+Current bindings repo isn't that much outsourced, up to Arik and Matt to fulfill issues and TODOs.
+
+Documentation most urgent chunks are : "overview"/"use cases"/"getting started".
+
+Node sample has a code skeleton, waiting on architecture ACK.
+
+### BOLTs
+
+`sync_complete` is good on our side thanks to Brian.
+
+`opt_shutdown_anysegwit` has an implementation.
+
+`opt_zero_htlc_tx_fee` before spec finalization.
+
+### Random
+
+Chaincode is doing an online Lightning study group in march.
+
+LDK python bindings are up to review, ping Sergi.
+
 
 ## 2021-01-11
 
