@@ -2,7 +2,7 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 
 # Schedule
 
-Meeting each other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
+Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
 # Agenda
 
