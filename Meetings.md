@@ -6,7 +6,10 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 # Agenda
 
-**Next Meeting**: 2021-02-22 19:00 UTC on LDK slack #ldk-dev chair: Jeff
+**Next Meeting**: 2021-03-08 19:00 UTC on LDK slack #ldk-dev chair: up-to-grab
+
+* merge-script
+* anchor output review cycle
 
 What's up ?
 
