@@ -8,7 +8,7 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 **Next Meeting**: 2021-03-08 19:00 UTC on LDK slack #ldk-dev chair: up for grabs
 
-* Progress towards 0.0.14 (0.0.13 hopefully being released by then)
+* Progress towards 0.0.14 ([0.0.13](https://github.com/rust-bitcoin/rust-lightning/milestone/12) hopefully being released by then)
 * merge-script
 * anchor output review cycle
 
@@ -32,7 +32,7 @@ Chair: @arikso
 
 ### rust-lightning
 
-- On track to release 0.0.13
+- On track to release [0.0.13](https://github.com/rust-bitcoin/rust-lightning/milestone/12)
   - Outstanding PRs: [646](https://github.com/rust-bitcoin/rust-lightning/pull/646) (MPP), [756](https://github.com/rust-bitcoin/rust-lightning/pull/756), [791](https://github.com/rust-bitcoin/rust-lightning/pull/791), [803](https://github.com/rust-bitcoin/rust-lightning/pull/803)
   - Potentially included PRs: [802](https://github.com/rust-bitcoin/rust-lightning/pull/802)
 - Other open PRs: [794](https://github.com/rust-bitcoin/rust-lightning/pull/794)
