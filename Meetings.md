@@ -43,7 +43,7 @@ Chair: @arikso
   - Feature exposure for C bindings close to completion
     - To be incorporated into "regular" Java and Android libraries
   - Targeting this week for decent-ish Swift generator
-  - Nearing completion of `NetGraphMsgHandler` for Python bindings
+  - Nearing completion of [`NetGraphMsgHandler`](https://docs.rs/lightning/0.0.12/lightning/routing/network_graph/struct.NetGraphMsgHandler.html) for Python bindings
 - Documentation
   - Updated Use Cases page
 - Sample implementations
