@@ -32,9 +32,9 @@ Chair: @arikso
 ### rust-lightning
 
 - On track to release 0.0.13
-  - Outstanding PRs: #646 (MPP), #756, #791, #803
-  - Potentially included PRs: #802
-- Other open PRs: #794
+  - Outstanding PRs: [646](https://github.com/rust-bitcoin/rust-lightning/pull/646) (MPP), [756](https://github.com/rust-bitcoin/rust-lightning/pull/756), [791](https://github.com/rust-bitcoin/rust-lightning/pull/791), [803](https://github.com/rust-bitcoin/rust-lightning/pull/803)
+  - Potentially included PRs: [802](https://github.com/rust-bitcoin/rust-lightning/pull/802)
+- Other open PRs: [794](https://github.com/rust-bitcoin/rust-lightning/pull/794)
 
 ### LDK
 
@@ -46,8 +46,8 @@ Chair: @arikso
 - Documentation
   - Updated Use Cases page
 - Sample implementations
-  - Landed ChannelManageer persistence (#752)
-  - SPV client pending review (#791, see above)
+  - Landed ChannelManageer persistence ([752](https://github.com/rust-bitcoin/rust-lightning/pull/752))
+  - SPV client pending review ([791](https://github.com/rust-bitcoin/rust-lightning/pull/791), see above)
 
 ### Dogfooding
 
