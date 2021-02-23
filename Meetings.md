@@ -13,31 +13,6 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 What's up ?
 
-## Rust-Lightning
-
-* 0.0.13: #756
-* MPP
-* #794, #763, #791, #799
-* review begs !
-
-### LDK
-
-* node sample, ARCH.md is up to review, charge on me to write TODOs
-* bindings
-* documentation : "How to dev a Lightclient", unified onboarding through node-sample code demo
-
-### BOLTs
-
-* new feature bit to advertize compression algorithms
-* smarter error codes: https://github.com/lightningnetwork/lightning-rfc/pull/834
-* funding expiry: https://github.com/lightningnetwork/lightning-rfc/pull/839
-* hold fees mail & proposal: https://github.com/lightningnetwork/lightning-rfc/pull/843
-
-### Random Box
-
-* upcoming Chaincode's Lightning Study Group
-
-
 # Past Meeting Notes
 
 ## 2021-02-22
