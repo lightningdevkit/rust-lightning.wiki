@@ -10,28 +10,28 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 ## Rust-Lightning
 
-0.0.13 blockers : #827, #826, #815
-anchor output review cycle
-upcoming 0.0.14 ?
-development cycle ?
-review begs
-merge-scripts
+* 0.0.13 blockers : #827, #826, #815
+* anchor output review cycle
+* upcoming 0.0.14 ?
+* development cycle ?
+* review begs
+* merge-scripts
 
 ## LDK
 
-node sample
-java bindings/application feedback
-use-cases documentation organization
-LDK roadmap organization
-website design improvements
-online hackhathons ?
+* node sample
+* java bindings/application feedback
+* use-cases documentation organization
+* LDK roadmap organization
+* website design improvements
+* online hackhathons ?
 
 ## Lightning
 
-dual-funding
-trampoline
-offers
-watchtowers
+* dual-funding
+* trampoline
+* offers
+* watchtowers
 
 # Past Meeting Notes
 
