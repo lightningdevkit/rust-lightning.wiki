@@ -4,6 +4,22 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 
 Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
+## Rust-Lightning
+* anchor output high-level lockin
+* Electrum-friendly block-api (#838, #840)
+* support for no_std platforms
+* lightning message signing/verification
+* channel parameters sanitization (#845, #849)
+* review begs
+
+## LDK
+* sample node v0 ! Here : https://github.com/lightningdevkit/ldk-sample/pull/4
+
+## Lightning
+* funding timeout recovery proposal
+* LN team 2021 priorities
+
+
 # Agenda
 
 **Next Meeting**: 2021-03-22 19:00 UTC on LDK slack #ldk-dev chair: up for grabs
