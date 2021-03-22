@@ -16,6 +16,7 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 ## LDK
 * sample node v0 ! Here : https://github.com/lightningdevkit/ldk-sample/pull/4
 * language bindings
+* website design brief update
 
 ## Lightning
 * funding timeout recovery proposal
