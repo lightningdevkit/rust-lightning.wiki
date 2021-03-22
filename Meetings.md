@@ -11,7 +11,6 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 * lightning message signing/verification
 * channel parameters sanitization (#845, #849)
 * #815 status
-* #851 status
 * review begs
 
 ## LDK
