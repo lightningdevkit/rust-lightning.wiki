@@ -13,10 +13,12 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 ## LDK
 * sample node v0
+* bindings ?
+* eventhandling guide
+* website wording confusion (twitter feedback)
 
 ## Lightning
-* funding timeout recovery proposal
-* LN team 2021 priorities
+* L2 onchain support irc meetings
 
 
 # Agenda
