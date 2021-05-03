@@ -5,25 +5,24 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
 ## Rust-Lightning
-* 0.0.14
-* invoices
-* #844 compatibility with other implem ?
-* anchor output #642 : new enums
-* Electrum-friendly APIs followups ?
+* 0.0.14 : #901 + #845
+* 0.0.15 scope : #892 + #851 + #642 ?
+* no_std support/lightning-signer support ?
 
 ## LDK
-* sample node v0
-* bindings ?
+* sample v0
+* java bindings + invoice api
 * eventhandling guide
-* website wording confusion (twitter feedback)
+* Bitcoin DevUX Events
 
 ## Lightning
-* L2 onchain support irc meetings
-
+* OG Funding Timeout Recovery Proposal over KEYOLO variant
+* Deterministic point : no
+* L2 onchain workshops, moar subjects : https://lists.linuxfoundation.org/pipermail/lightning-dev/2021-April/003002.html
 
 # Agenda
 
-**Next Meeting**: 2021-04-19 19:00 UTC on LDK slack #ldk-dev chair: up for grabs
+**Next Meeting**: 2021-05-03 19:00 UTC on LDK slack #ldk-dev chair: up for grabs
 
 
 
