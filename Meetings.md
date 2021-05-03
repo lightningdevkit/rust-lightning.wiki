@@ -13,7 +13,7 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 * sample v0
 * java bindings + invoice api
 * eventhandling guide
-* Bitcoin DevUX Events
+* Bitcoin DevUX Events : https://docs.google.com/document/d/1cHn9sURqP3E23l7H6fXRqnFsVqJ6xPHFHCEihR0K2Hg/edit
 
 ## Lightning
 * OG Funding Timeout Recovery Proposal over KEYOLO variant
