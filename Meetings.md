@@ -5,20 +5,18 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
 ## Rust-Lightning
-* 0.0.14 : #901 + #845
-* 0.0.15 scope : #892 + #851 + #642 ?
-* no_std support/lightning-signer support ?
+* 0.0.15 scope : #892 + #851 + #642 ? Review party !
+* Locking-down serialization format for main data structs ?
+* no_std support progress, rust-bitcoin #603
+* Begging review & miscs
 
 ## LDK
-* sample v0
-* java bindings + invoice api
-* eventhandling guide
-* Bitcoin DevUX Events : https://docs.google.com/document/d/1cHn9sURqP3E23l7H6fXRqnFsVqJ6xPHFHCEihR0K2Hg/edit
+* sample progress ?
+* miami ?
 
 ## Lightning
-* OG Funding Timeout Recovery Proposal over KEYOLO variant
-* Deterministic point : no
-* L2 onchain workshops, moar subjects : https://lists.linuxfoundation.org/pipermail/lightning-dev/2021-April/003002.html
+* quiescence protocol (#869)
+* option_simplified_update (#867)
 
 # Agenda
 
