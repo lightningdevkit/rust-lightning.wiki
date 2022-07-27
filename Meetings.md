@@ -2,7 +2,7 @@ See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7
 
 # Schedule
 
-Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
+Meeting every other Monday at 19:00 UTC on the discord channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
 
 ## Rust-Lightning
 * 0.0.15 scope : #892 + #851 + #642 ? Review party !
@@ -20,7 +20,7 @@ Meeting every other Monday at 19:00 UTC on the slack channel #ldk-dev when the L
 
 # Agenda
 
-**Next Meeting**: 2021-05-03 19:00 UTC on LDK slack #ldk-dev chair: up for grabs
+**Next Meeting**: See the LDK Discord channel #ldk-dev
 
 
 
