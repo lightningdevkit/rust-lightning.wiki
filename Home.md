@@ -1,5 +1,5 @@
 Welcome to the rust-lightning wiki!
 
-### [[Meetings|Meetings]]
+### [[Meeting Notes|Meeting Notes]]
 
-We have regular meetings on the LDK slack channel #ldk-dev.
+Live LDK devevelopment meetings are held every other Monday 19:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting).
