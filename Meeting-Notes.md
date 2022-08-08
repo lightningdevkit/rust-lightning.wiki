@@ -1,8 +1,9 @@
-See the [LDK Roadmap](https://docs.google.com/document/d/1VunFXeYlRICTO4DHK9oPy7NM4m2ikVvHzph2Toq890w/edit#heading=h.sxl6s6jiei00) for context on the project.
+See the [LDK Milestones](https://github.com/lightningdevkit/rust-lightning/milestones?direction=asc&sort=title&state=open) for context on the project.
 
 # Schedule
 
-Meeting every other Monday at 19:00 UTC on the discord channel #ldk-dev when the LN dev doesn't happen. Chair is rotating and up to any regular contributor.
+Live LDK devevelopment meetings are held every other Monday 19:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting). Upcoming events can be found in the [LDK calendar](https://calendar.google.com/calendar/embed?src=c_e6fv6vlshbpoob2mmbvblkkoj4%40group.calendar.google.com).
+
 
 ## Rust-Lightning
 * 0.0.15 scope : #892 + #851 + #642 ? Review party !
