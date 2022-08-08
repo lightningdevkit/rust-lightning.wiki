@@ -14,7 +14,7 @@
 	- If we’re trying to get it in end of next week, should make it. Slipped on stuff getting 2nd reviewer
 	- Ariard: was thinking of using this for next review club 
 
-## Roadmap Progress (https://docs.google.com/document/d/1W-zbVmKLaZUhz0EcI_rYRPWchVusblBdmAeung2aBQI/edit)
+## Roadmap Progress
 * Developer support
 	- Conor: open for some basic installation introduction, minus swift. 
 	- Wondering about progress on cocoapods, that’d be good
