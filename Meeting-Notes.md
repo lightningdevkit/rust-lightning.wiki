@@ -1,19 +1,18 @@
 See the [LDK Milestones](https://github.com/lightningdevkit/rust-lightning/milestones?direction=asc&sort=title&state=open) for context on the project.
 
 # Schedule
-
 Live LDK devevelopment meetings are held every other Monday 19:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting). Upcoming events can be found in the [LDK calendar](https://calendar.google.com/calendar/embed?src=c_e6fv6vlshbpoob2mmbvblkkoj4%40group.calendar.google.com).
 
 
 # Past Meeting Notes
-[[Meeting Notes 2022-08-08]]
-[[Meeting Notes 2021-03-08]]
-[[Meeting Notes 2021-02-22]]
-[[Meeting Notes 2021-02-08]]
-[[Meeting Notes 2021-01-11]]
-[[Meeting Notes 2020-12-28]]
-[[Meeting Notes 2020-11-30]]
-[[Meeting Notes 2020-11-16]]
-[[Meeting Notes 2020-10-19]]
-[[Meeting Notes 2020-10-05]]
-[[Meeting Notes 2020-09-21]]
+* [[Meeting Notes 2022-08-08]]
+* [[Meeting Notes 2021-03-08]]
+* [[Meeting Notes 2021-02-22]]
+* [[Meeting Notes 2021-02-08]]
+* [[Meeting Notes 2021-01-11]]
+* [[Meeting Notes 2020-12-28]]
+* [[Meeting Notes 2020-11-30]]
+* [[Meeting Notes 2020-11-16]]
+* [[Meeting Notes 2020-10-19]]
+* [[Meeting Notes 2020-10-05]]
+* [[Meeting Notes 2020-09-21]]
