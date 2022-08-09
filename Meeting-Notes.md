@@ -11,6 +11,7 @@ Live LDK devevelopment meetings are held every other Monday 19:00 UTC in the [LD
 * [[Meeting Notes 2022-06-27]]
 * [[Meeting Notes 2022-06-13]]
 * [[Meeting Notes 2022-03-07]]
+* [[Meeting Notes 2021-06-14]]
 * [[Meeting Notes 2021-03-08]]
 * [[Meeting Notes 2021-02-22]]
 * [[Meeting Notes 2021-02-08]]
