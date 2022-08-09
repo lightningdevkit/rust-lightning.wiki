@@ -18,7 +18,7 @@
 	* Val to review
 
 ## DLC
-	* Tibo’s node_id PR merged
+* Tibo’s node_id PR merged
 
 ## Spec
 * Warnings 
