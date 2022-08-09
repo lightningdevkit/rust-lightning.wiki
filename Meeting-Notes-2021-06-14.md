@@ -49,8 +49,8 @@
 * Jeff: matt and val have put a lot out last week. There’s a rust and java version for building a node cuz diffs between the two. I’m working on Using LDK guide, gonna get to your feedback today. Small change val opened for me in blockchain data for electrum users. 
 
 # Release
-Matt: how much promotion do we wanna do for this vs 0.99 vs 0.1? 
-Jeff: could push back but i was thinking for 0.1 cuz it’ll have ldk website in a happier place hopefully. More shine on it. 
+* Matt: how much promotion do we wanna do for this vs 0.99 vs 0.1? 
+* Jeff: could push back but i was thinking for 0.1 cuz it’ll have ldk website in a happier place hopefully. More shine on it. 
 
 # Rfc
 * Ariard: 
