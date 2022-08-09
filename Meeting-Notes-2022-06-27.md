@@ -1,10 +1,10 @@
 ## Discord vs Slack
-	 - Ariard: some people are on discord, some on slack, etc. 
-	 - Steve: discussing exclusively posting new stuff on discord, but we’ll keep slack around til it dies off? Is that the proposal? I’m on board w/ that 
-	 - Can’t keep slack msg history due to per-user cost, doesn’t work for public slack, like 100k/year+ 
-	 - Steve: we may see a natural migration to discord if we mostly post there 
-	 - Jeff: could encourage active people like overtorment to move over there 
-	 - Would be nice to get commit-stream over to discord, etc 
+- Ariard: some people are on discord, some on slack, etc. 
+- Steve: discussing exclusively posting new stuff on discord, but we’ll keep slack around til it dies off? Is that the proposal? I’m on board w/ that 
+- Can’t keep slack msg history due to per-user cost, doesn’t work for public slack, like 100k/year+ 
+- Steve: we may see a natural migration to discord if we mostly post there 
+- Jeff: could encourage active people like overtorment to move over there 
+- Would be nice to get commit-stream over to discord, etc 
 
 ## Releases
 * 0.0.108 (https://github.com/lightningdevkit/rust-lightning/milestone/26)
