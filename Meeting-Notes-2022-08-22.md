@@ -52,8 +52,8 @@
 	- Steve: every wallet dev needs a storage solution. In addition, we wanna support multi device sync. blockstream/GL may be building their own solution here. There’s potential for collaboration. In the future, someone who isn’t using GL will likely need sth like this as well 
 
 ## Spec (https://github.com/lightning/bolts/issues/1017)
-	- 1014 we need to do
-	- BOLT12/OMs: rusty has been implementing a lot of changes here from our feedback. Implementations seem to be driving forward with this 
+- 1014 we need to do
+- BOLT12/OMs: rusty has been implementing a lot of changes here from our feedback. Implementations seem to be driving forward with this 
 ## Misc
 * review begs?
 
