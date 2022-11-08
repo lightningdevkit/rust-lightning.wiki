@@ -1,7 +1,9 @@
 See the [LDK Milestones](https://github.com/lightningdevkit/rust-lightning/milestones?direction=asc&sort=title&state=open) for context on the project.
 
 # Schedule
-Live LDK devevelopment meetings are held every other Monday 17:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting). Upcoming events can be found in the [LDK calendar](https://calendar.google.com/calendar/embed?src=c_e6fv6vlshbpoob2mmbvblkkoj4%40group.calendar.google.com).
+Live LDK devevelopment meetings are held every other Monday 17:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting).
+
+Upcoming events can be found in the [LDK calendar](https://calendar.google.com/calendar/embed?src=c_e6fv6vlshbpoob2mmbvblkkoj4%40group.calendar.google.com).
 
 
 # Past Meeting Notes
