@@ -74,6 +74,6 @@
 * 2022/11/07 (https://github.com/lightning/bolts/issues/1038)
 * Channel jamming follow-up meeting today https://meet.jit.si/UnjammingLN 
 
-Misc
+## Misc
 * review begs?
 
