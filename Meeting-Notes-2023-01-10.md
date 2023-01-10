@@ -49,11 +49,11 @@ See Dependent Projects for per-LDK-project priorities
 * VSS (Versioned Storage Service)
 	- Looking to create a PR for the impl, several in the pipeline as well 
 * LDK Node
-	- First update ‚Äì project was previously known as LdkLite, now named LDK Node. 
+	- First update - project was previously known as LdkLite, now named LDK Node. 
 	- Quite a bit of progress: transaction sync PR to upstream against esplora upstream could be considered safe now. 
 	- Electrum version is in the pipeline too, started working on that, to be a follow-up PR
 	- Then i improved integration bdk on-chain wallet. Whenever a channel is closed, it'll now go back to outputs managed by bdk wallet. No extra spend there. 
-	- Progress on UniFFI bindings, but still pending because it's tricky. Bindings generation works, but still need some glue code for swift bindings to build/wrap in proper packages. But there has been some progress ‚Äì bitcoin savior announced he made progress on flutter bindings for LDK Node. 
+	- Progress on UniFFI bindings, but still pending because it's tricky. Bindings generation works, but still need some glue code for swift bindings to build/wrap in proper packages. But there has been some progress - bitcoin savior announced he made progress on flutter bindings for LDK Node. 
 * Dual funding channels (new)
 	- Dunxen: Jeff and I are meeting to discuss the InteractiveTxConstructor which overlaps with splicing 
 * Splicing
@@ -71,7 +71,7 @@ See Dependent Projects for per-LDK-project priorities
 	- Interested in async payments + trampoline routing 
 	- Possibly interested in liquidity ads/peerswap 
 	- Interested in some FOSS full node impls we can pick up for LDK 
-	- Steve: curious re: running ldk in a server ‚Äì would you want the full ldk api, and if so, which language? If not, we're developing LdkNode focused on mobile rn, but it could be a project in the future to configure it for servers with an rpc api. 
+	- Steve: curious re: running ldk in a server - would you want the full ldk api, and if so, which language? If not, we're developing LdkNode focused on mobile rn, but it could be a project in the future to configure it for servers with an rpc api. 
 	- Specific interest is the LSP use case. The spec API. 
 	- As far as mobile, already built our own react native LDK mobile node. But if LDK Node is better, we'd consider it, but we're likely too deep in our own implementation 
 	- Steve: not aware of ldk pathfinding issues. More details?
