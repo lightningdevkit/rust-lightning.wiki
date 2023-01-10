@@ -53,9 +53,9 @@
 * VLS (https://gitlab.com/lightning-signer/validating-lightning-signer)
 	- Devrandom: continuing to work on our MVP milestones. Going to put up a roadmap on our website explaining what that entails 
 	- Also involved in security audit being done by a 3rd party 
-+ going to have a couple of announcements coming up 
-	- Ken: past couple weeks, working on pre-approve invoice and pre-approve keysend APIs upstream into CLN. so those are ways for the node to check that an invoice/keysend will be OK in a good soft failure environment, so easy to fail if they exceed a velocity control.
-	- In ldk, looking forward to helping out testing bolt12 code. We should be ready to parse invoices, etc, so should be able to flush out any early issues. 
+	- going to have a couple of announcements coming up 
+		- Ken: past couple weeks, working on pre-approve invoice and pre-approve keysend APIs upstream into CLN. so those are ways for the node to check that an invoice/keysend will be OK in a good soft failure environment, so easy to fail if they exceed a velocity control.
+		- In ldk, looking forward to helping out testing bolt12 code. We should be ready to parse invoices, etc, so should be able to flush out any early issues. 
 * Sensei (https://github.com/L2-Technology/sensei)
 * Synonym (https://github.com/synonymdev/ldk-node-js)
 * Komodo DEX (https://github.com/KomodoPlatform/atomicDEX-API)
