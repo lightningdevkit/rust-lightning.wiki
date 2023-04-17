@@ -64,7 +64,7 @@
     - Matt: a few things.. We should document it, you’re right. The project is still fairly small in terms of contributor base of people who are doing regular review, which is the threshold for any permissions granted. We have a lot of drive-by contributors, SoB folks who may or may not stick around, but the set of people who do regular review is fairly small. Not sure how much process we need to do. You also highlighted that we should move to merging being the bitcoin core maintainer script, which does pgp signing, etc, and we should. So far, i’ve still personally reviewed everything locally w/o trusting github. But we should move to a more formal process. Been hesitant to suggest it since we’re a small group of regular reviewers. Up to everyone else if we should do this now or wait more. 
     - Val: workload overwhelming, i vote dealing with this in 2024
     - Zak: note that we could use something other than pgp
-    - Matt: <extolls pgp virtues> 
+    - Matt: *extolls pgp virtues*
     - Jeff: we could make this an 0.1 thing (matt: +1) 
     - Matt: this wouldn’t require pgp signatures of the ACKs, a little extra for reviewers. Voluntary for bitcoin core to sign signed-off commits 
 
