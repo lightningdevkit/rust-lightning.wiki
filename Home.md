@@ -2,4 +2,4 @@ Welcome to the rust-lightning wiki!
 
 ### [[Meeting Notes|Meeting Notes]]
 
-Live LDK devevelopment meetings are held every other Monday 19:00 UTC in the [LDK Dev Jitsi Meeting Room](https://meet.jit.si/ldkdevmeeting).
+Live LDK development meetings are held regularly, see [CONTRIBUTING](https://github.com/lightningdevkit/rust-lightning/blob/main/CONTRIBUTING.md#communication-channels) for more information.
