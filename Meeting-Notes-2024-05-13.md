@@ -5,13 +5,13 @@
 - 0.0.124 (https://github.com/lightningdevkit/rust-lightning/milestone/42)
 - 0.1 (https://github.com/lightningdevkit/rust-lightning/milestone/1)
 ## LDK Node Release
-    - Tnull been OOO but now back 
-    - Today landed upgrade PR for lightning-liquidity for 0.0.123 and pushed out a new release
-    - Using that, landed the final 123 upgrade PR for LDK Node, which unblocked a lot of PRs 
-    - When the open PRs landed, we are close to a 0.3 
-    - BOLT 12 coming in the next LDK Node release 
-    - Anchors PR still pending, wpaulino to take a look 
-    - https://github.com/lightningdevkit/ldk-node/issues/192 
+- Tnull been OOO but now back 
+- Today landed upgrade PR for lightning-liquidity for 0.0.123 and pushed out a new release
+- Using that, landed the final 123 upgrade PR for LDK Node, which unblocked a lot of PRs 
+- When the open PRs landed, we are close to a 0.3 
+- BOLT 12 coming in the next LDK Node release 
+- Anchors PR still pending, wpaulino to take a look 
+- https://github.com/lightningdevkit/ldk-node/issues/192 
 ## Language bindings
 ## Developer support
 ## Feature progress
