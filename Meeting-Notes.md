@@ -7,6 +7,7 @@ Upcoming events can be found in the [LDK calendar](https://calendar.google.com/c
 
 
 # Past Meeting Notes
+* [[Meeting Notes 2024-08-19]]
 * [[Meeting Notes 2024-08-05]]
 * [[Meeting Notes 2024-07-22]]
 * [[Meeting Notes 2024-07-08]]
