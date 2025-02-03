@@ -1,11 +1,11 @@
 ## LDK Releases
-    - 0.1 (https://github.com/lightningdevkit/rust-lightning/milestone/1)
-        - Officially out! 
-        - Had a few moderate bugfixes plus adding back some removed apis in 0.1.1 which has also been out for a week 
-    - 0.1.1 (https://github.com/lightningdevkit/rust-lightning/milestone/17)
-        - No new features, some small apis re-added, just bug fixes 
-        - We’re now doing backport bugfix-only releases and will continue to do on the 0.1 branch and as we moved towards 0.2 
-    - 0.2 (https://github.com/lightningdevkit/rust-lightning/milestone/2)
+- 0.1 (https://github.com/lightningdevkit/rust-lightning/milestone/1)
+    - Officially out! 
+    - Had a few moderate bugfixes plus adding back some removed apis in 0.1.1 which has also been out for a week 
+- 0.1.1 (https://github.com/lightningdevkit/rust-lightning/milestone/17)
+    - No new features, some small apis re-added, just bug fixes 
+    - We’re now doing backport bugfix-only releases and will continue to do on the 0.1 branch and as we moved towards 0.2 
+- 0.2 (https://github.com/lightningdevkit/rust-lightning/milestone/2)
 
 ## LDK Node Release
 - 0.5 (https://github.com/lightningdevkit/ldk-node/milestone/5)
