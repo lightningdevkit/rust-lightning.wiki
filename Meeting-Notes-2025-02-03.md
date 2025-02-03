@@ -14,14 +14,14 @@
     - Looking to have a release either end of this week or next week 
 
 ## Language bindings
-    - 0.1 release had language bindings shipped
-    - 0.1.1 has not yet, trying to fix a few other things in lang bindings and include the lightning-liquidity crate. Work is ongoing but should be there soon, next week or 2 
-    - Support for language bindings in swift for LDK (not LDK Node) are on pause due to lack of demand 
-    - If anyone is using those or wants to, they should speak up and we can resume. But until that happens probably not doing releases of main ldk bindings in swift 
+- 0.1 release had language bindings shipped
+- 0.1.1 has not yet, trying to fix a few other things in lang bindings and include the lightning-liquidity crate. Work is ongoing but should be there soon, next week or 2 
+- Support for language bindings in swift for LDK (not LDK Node) are on pause due to lack of demand 
+- If anyone is using those or wants to, they should speak up and we can resume. But until that happens probably not doing releases of main ldk bindings in swift 
 
 ## Developer support
-    - Had a few case studies go out recently. Fedimint lightning gateway, lightspark case study coming out soon 
-    - Also submitting a few projects to the BOSS chaincode program. If anyone has other ideas reach out to Conor Okus 
+- Had a few case studies go out recently. Fedimint lightning gateway, lightspark case study coming out soon 
+- Also submitting a few projects to the BOSS chaincode program. If anyone has other ideas reach out to Conor Okus 
 
 ## Feature progress
 - Async payments
