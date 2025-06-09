@@ -1,8 +1,8 @@
 ## LDK Releases
-    - 0.1.4 (https://github.com/lightningdevkit/rust-lightning/milestone/47)
-    - This came out, fixes some specific issues and a minor security issue 
-    - 0.2 (https://github.com/lightningdevkit/rust-lightning/milestone/17)
-        - Making progress, still a little ways off waiting on a major feature to ship 
+- 0.1.4 (https://github.com/lightningdevkit/rust-lightning/milestone/47)
+   - This came out, fixes some specific issues and a minor security issue 
+- 0.2 (https://github.com/lightningdevkit/rust-lightning/milestone/17)
+   - Making progress, still a little ways off waiting on a major feature to ship 
 ## LDK Node Release
 - 0.6 (https://github.com/lightningdevkit/ldk-node/milestone/6)
     - Released 0.6 today
